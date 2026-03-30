@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-surface: #f7f9fb;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-container: #eceef0;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-highest: #e0e3e5;
+  
+  --color-primary-container: #131b2e;
+  --color-on-primary-container: #7c839b;
+  
+  --color-tertiary-fixed: #62fae3;
+  --color-tertiary-fixed-dim: #3cddc7;
+  --color-on-tertiary-fixed-variant: #005047;
+  --color-on-tertiary-container: #009485;
+  
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #45464d;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(224, 227, 229, 0.6);
+    backdrop-filter: blur(20px);
+  }
+  
+  .machined-satin {
+    background: linear-gradient(135deg, #1e293b 0%, #131b2e 100%);
+  }
+  
+  .ai-accent {
+    border-left: 1px solid #62fae3;
+  }
+}
+
+body {
+  @apply bg-surface text-on-surface font-sans antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-headline;
+}
